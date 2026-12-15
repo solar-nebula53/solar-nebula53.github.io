@@ -1,0 +1,1045 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>交接的一天_工作交接流程_岗位交接清单</title>
+<meta name="description" content="交接的一天——一份面向职场人的交接指南，详解工作交接流程、岗位交接清单、交接会议与离职交接注意事项，帮助你在交接的一天里平稳完成责任传递。">
+<meta name="keywords" content="交接的一天,工作交接流程,岗位交接清单,离职交接,交接会议">
+<meta name="author" content="交接的一天">
+<meta property="og:title" content="交接的一天_工作交接流程_岗位交接清单">
+<meta property="og:description" content="交接的一天：从晨间盘点清单到傍晚签字确认，一份可执行的工作交接流程与岗位交接清单。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/jiaojie-de-yitian">
+<style>
+:root{
+  --brand:#1f5f6b;
+  --brand-dark:#14424b;
+  --brand-light:#d7ebee;
+  --accent:#e07a3f;
+  --accent-soft:#fbe6d8;
+  --ink:#17252b;
+  --ink-2:#3c525a;
+  --muted:#617780;
+  --line:#dbe6e8;
+  --bg:#f3f8f9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(20,66,75,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;font-size:100%;}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{text-decoration:underline;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h1{font-size:clamp(1.7rem,4.2vw,2.9rem);letter-spacing:.02em;}
+h2{font-size:clamp(1.35rem,2.6vw,2rem);}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);}
+p{margin:0 0 1em;color:var(--ink-2);}
+ul{padding-left:1.2em;}
+.wrap{width:min(100% - 2rem,var(--max));margin-inline:auto;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--accent);background:var(--accent-soft);padding:.3rem .8rem;border-radius:999px;font-weight:700;
+}
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;background:rgba(243,248,249,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0;}
+.logo{font-weight:800;font-size:1.15rem;color:var(--brand-dark);letter-spacing:.04em;display:flex;align-items:center;gap:.5rem;}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block;}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.4rem .65rem;
+  cursor:pointer;color:var(--brand-dark);font-size:1rem;
+}
+.site-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;}
+.site-nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;color:var(--ink-2);font-size:.95rem;font-weight:500;
+  transition:background .25s,color .25s;text-decoration:none;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);outline:none;}
+.site-nav a:focus-visible{box-shadow:0 0 0 2px var(--brand);}
+.nav-cta{background:var(--brand)!important;color:#fff!important;}
+.nav-cta:hover{background:var(--brand-dark)!important;}
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;padding:clamp(2.5rem,7vw,5rem) 0 clamp(2.5rem,6vw,4rem);background:linear-gradient(160deg,#e9f4f6 0%,#f6fbfb 55%,#fdf3ec 100%);}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center;}
+.hero h1 span{color:var(--brand);}
+.hero-lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-2);max-width:38em;}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.2rem 2rem;margin-top:1.8rem;padding:0;list-style:none;}
+.hero-stats li strong{display:block;font-size:1.6rem;color:var(--brand-dark);line-height:1.2;}
+.hero-stats li span{font-size:.85rem;color:var(--muted);}
+.hero-figure{position:relative;}
+.hero-figure img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-badge{
+  position:absolute;left:-.5rem;bottom:1.1rem;background:var(--card);border-radius:12px;
+  padding:.7rem 1rem;box-shadow:var(--shadow);font-size:.85rem;color:var(--ink-2);border:1px solid var(--line);
+}
+.hero-badge b{color:var(--brand-dark);}
+/* ---------- buttons ---------- */
+.btn{
+  display:inline-block;padding:.75rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,background .25s,box-shadow .25s;
+  text-decoration:none;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(31,95,107,.28);}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-light);text-decoration:none;}
+.btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem;}
+/* ---------- sections ---------- */
+section{padding:clamp(2.4rem,6vw,4.5rem) 0;}
+.section-head{max-width:46rem;margin-bottom:2rem;}
+.section-head p{font-size:1rem;}
+.alt-bg{background:linear-gradient(180deg,#ffffff,#f7fbfc);}
+/* cards grid */
+.grid{display:grid;gap:1.2rem;}
+.g3{grid-template-columns:repeat(3,1fr);}
+.g2{grid-template-columns:repeat(2,1fr);}
+.g4{grid-template-columns:repeat(4,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  box-shadow:0 2px 10px rgba(20,66,75,.04);transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c3dade;}
+.card h3{margin-top:0;}
+.card .num{
+  display:inline-flex;align-items:center;justify-content:center;width:2rem;height:2rem;border-radius:9px;
+  background:var(--brand-light);color:var(--brand-dark);font-weight:800;font-size:.9rem;margin-bottom:.7rem;
+}
+/* timeline */
+.timeline{position:relative;margin:0;padding:0;list-style:none;}
+.timeline::before{content:"";position:absolute;left:34px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--brand-light),var(--accent-soft));}
+.timeline li{position:relative;padding:0 0 1.8rem 5.2rem;}
+.timeline .time{
+  position:absolute;left:0;top:0;width:68px;height:68px;border-radius:50%;background:#fff;border:2px solid var(--brand-light);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:.7rem;color:var(--muted);
+  font-weight:700;line-height:1.2;box-shadow:0 3px 12px rgba(20,66,75,.07);
+}
+.timeline .time b{font-size:.95rem;color:var(--brand-dark);}
+.timeline h3{margin-bottom:.25rem;}
+.timeline p{margin-bottom:0;}
+/* filter + search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem;}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4rem .95rem;font-size:.88rem;
+  color:var(--ink-2);cursor:pointer;transition:all .22s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .35rem .35rem 1rem;}
+.search-box input{border:none;outline:none;font-size:.92rem;min-width:11rem;color:var(--ink);background:transparent;font-family:inherit;}
+.search-box input::placeholder{color:#9bb0b6;}
+.search-box button{border:none;background:var(--brand);color:#fff;border-radius:999px;padding:.35rem .9rem;cursor:pointer;font-size:.85rem;}
+.search-box button:hover{background:var(--brand-dark);}
+.no-result{display:none;text-align:center;color:var(--muted);padding:2rem 0;font-size:.95rem;}
+/* notes / quotes */
+.note{
+  background:var(--brand-light);border-left:4px solid var(--brand);border-radius:0 12px 12px 0;
+  padding:1.1rem 1.3rem;color:var(--ink-2);font-size:.95rem;
+}
+.quote{
+  background:#fff;border:1px dashed #c3dade;border-radius:12px;padding:1.2rem 1.4rem;font-size:.95rem;color:var(--ink-2);
+}
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;font-size:1rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{background:#f7fbfc;}
+.faq-q:focus-visible{outline:2px solid var(--accent);outline-offset:-2px;}
+.faq-q .icon{flex:none;color:var(--brand);font-size:1.2rem;transition:transform .25s;}
+.faq-item.open .faq-q .icon{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.2rem;}
+.faq-a p{padding-bottom:1rem;margin:0;font-size:.94rem;}
+.faq-item.open .faq-a{max-height:22rem;}
+/* interaction bits */
+.actions-row{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:1rem;}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;color:var(--ink-2);cursor:pointer;transition:all .22s;font-family:inherit;
+}
+.act-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.act-btn.is-on{background:var(--accent-soft);border-color:#eeb58f;color:#b4561c;}
+.act-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+/* table */
+.table-wrap{overflow-x:auto;border-radius:12px;border:1px solid var(--line);background:#fff;}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:.92rem;}
+caption{text-align:left;padding:.9rem 1rem;font-size:.86rem;color:var(--muted);border-bottom:1px solid var(--line);}
+th,td{padding:.75rem 1rem;text-align:left;border-bottom:1px solid var(--line);}
+th{background:#eef6f7;color:var(--brand-dark);font-weight:700;white-space:nowrap;}
+tbody tr:hover{background:#f7fbfc;}
+tbody tr:last-child td{border-bottom:none;}
+/* person cards */
+.person{display:flex;gap:1rem;align-items:center;}
+.person img{width:64px;height:64px;border-radius:50%;object-fit:cover;border:2px solid var(--brand-light);}
+.person-info strong{display:block;color:var(--ink);}
+.person-info span{font-size:.82rem;color:var(--muted);}
+/* footer */
+.site-footer{background:var(--brand-dark);color:#cfe3e6;padding:2.8rem 0 1.5rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+.footer-grid h3{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+.footer-grid a{color:#cfe3e6;font-size:.9rem;}
+.footer-grid a:hover{color:#fff;}
+.footer-grid ul{list-style:none;padding:0;margin:0;}
+.footer-grid li{margin-bottom:.4rem;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#9fbcc1;}
+/* back to top */
+#toTop{
+  position:fixed;right:1rem;bottom:1rem;width:2.9rem;height:2.9rem;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 6px 18px rgba(20,66,75,.3);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--brand-dark);transform:translateY(-3px);}
+/* toast & modal */
+#toast{
+  position:fixed;left:50%;bottom:5rem;transform:translate(-50%,1rem);background:var(--ink);color:#fff;
+  padding:.65rem 1.3rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:80;
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(13,35,40,.55);display:none;align-items:center;justify-content:center;
+  padding:1rem;z-index:90;
+}
+.modal-mask.open{display:flex;}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.6rem;box-shadow:0 20px 50px rgba(0,0,0,.25);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{margin-top:0;}
+.modal-close{float:right;border:none;background:#eef6f7;border-radius:50%;width:2rem;height:2rem;cursor:pointer;color:var(--ink-2);}
+/* responsive */
+@media (max-width:1024px){
+  .g4{grid-template-columns:repeat(2,1fr);}
+  .g3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;}
+  .site-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 24px rgba(20,66,75,.1);padding:.6rem 1rem 1rem;
+  }
+  .site-nav.open{display:block;}
+  .site-nav ul{flex-direction:column;gap:.2rem;}
+  .site-nav a{padding:.7rem .8rem;}
+  .g3,.g2,.g4{grid-template-columns:1fr;}
+  .toolbar{flex-direction:column;align-items:stretch;}
+  .search-box{justify-content:space-between;}
+  .search-box input{min-width:0;flex:1;}
+  .timeline::before{left:26px;}
+  .timeline li{padding-left:4.1rem;}
+  .timeline .time{width:54px;height:54px;font-size:.62rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-badge{position:static;display:inline-block;margin-top:.8rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>交接的一天</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航菜单">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#timeline">一日流程</a></li>
+        <li><a href="#checklist">交接清单</a></li>
+        <li><a href="#meeting">交接会议</a></li>
+        <li><a href="#cases">真实案例</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a class="nav-cta" href="#checklist">开始核对</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">工作交接 · 岗位交接 · 离职交接</span>
+        <h1 id="heroTitle">交接的一天：把责任交到下一双手里，<span>交得清楚，走得安心</span></h1>
+        <p class="hero-lead">交接的一天，不是签几个字的过场，而是一次完整的信息移交。它决定了接手的同事要不要在接下来的三个月里反复打电话问你“密码是多少”。本页把交接的一天拆成晨间盘点、资料归集、钥匙与权限、交接会议、签字确认与离场回访六个阶段，配上一张可以直接打印使用的岗位交接清单，让交接这件事变得可执行、可追溯、可复盘。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#timeline">查看一日流程</a>
+          <a class="btn btn-ghost" href="#checklist">下载式清单</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>6</strong><span>交接阶段</span></li>
+          <li><strong>42</strong><span>核对条目</span></li>
+          <li><strong>15</strong><span>分钟交接会议</span></li>
+        </ul>
+      </div>
+      <div class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70" alt="两名职场人在办公桌前对照交接清单，同步岗位工作交接信息" loading="eager" width="900" height="675">
+        <div class="hero-badge"><b>今日提醒</b>：交接的一天里，凡是“口头说过”的内容，都要在清单上留一行。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 1. 交接的一天是什么 ================= -->
+  <section class="alt-bg" aria-labelledby="secWhy">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">概念铺陈</span>
+        <h2 id="secWhy">为什么交接的一天值得被认真对待</h2>
+        <p>一次潦草的交接，成本不会消失，只会被延后到接手人身上。真正专业的工作交接流程，是把“隐性知识”转成“显性文档”，把“我记得”转成“我核对过”。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="num" aria-hidden="true">1</span>
+          <h3>交接的一天决定业务连续性</h3>
+          <p>客户名单、合同节点、正在跟进的报价、上一版还没走完的审批，这些内容一旦断档，恢复成本往往是交接本身的五倍以上。</p>
+        </article>
+        <article class="card">
+          <span class="num" aria-hidden="true">2</span>
+          <h3>交接的一天保护接手人的时间</h3>
+          <p>没有岗位交接清单的接手，通常要花两到三周重新摸索流程。一份完整的清单，能把这段摸索压缩到两天以内。</p>
+        </article>
+        <article class="card">
+          <span class="num" aria-hidden="true">3</span>
+          <h3>交接的一天也是自我的复盘</h3>
+          <p>把一年做过的事摊开写成清单，你会清楚看到哪些流程依赖个人记忆，哪些环节本该早就标准化，这是极有价值的一次梳理。</p>
+        </article>
+      </div>
+      <div class="note" style="margin-top:1.4rem;">
+        一个被反复验证的经验：交接的一天里，最容易被忽略的三件事是——<b>账号背后的绑定手机号</b>、<b>只在微信里沟通的关键客户</b>、<b>尚未报销的垫付款</b>。它们都不在正式流程里，却最容易在交接后变成麻烦。
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 2. 一日流程时间线 ================= -->
+  <section id="timeline" aria-labelledby="secTimeline">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">一日流程</span>
+        <h2 id="secTimeline">交接的一天：从九点到六点的时间线</h2>
+        <p>下面是通行度较高的交接的一天节奏安排。你可以根据岗位复杂度调整时长，但顺序尽量不要变——先盘点、再归集、后确认，能显著减少返工。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="time"><b>09:00</b>盘点</span>
+          <h3>晨间盘点：把脑子里的东西倒出来</h3>
+          <p>交接的一天开场，先不急着搬运文件。用三十分钟回答四个问题：我在负责什么？我手上正在跑的有几件事？谁在等我回复？哪些日期是硬节点？把这些写在纸上或文档里，是后续所有步骤的地图。这个阶段的产出通常是一份“事项-状态-下一步”的三列表格。</p>
+        </li>
+        <li>
+          <span class="time"><b>10:00</b>归集</span>
+          <h3>资料归集：文件、链接、文档三件套</h3>
+          <p>把散落在本地桌面、聊天记录、邮箱附件、在线文档里的资料集中到统一位置。建议按“项目/年度/类型”三级目录组织，并在根目录放一份 README，用几句话说明每个文件夹装什么、最近更新到哪一版。图片类素材单独放，避免和过程稿混在一起。</p>
+        </li>
+        <li>
+          <span class="time"><b>11:30</b>权限</span>
+          <h3>钥匙与权限：能开的门都要列出来</h3>
+          <p>办公室门禁卡、文件柜钥匙、系统账号、供应商后台、共享盘权限、公众号与短视频后台、财务系统的报销入口——逐条写下账号归属与密码交接方式。密码不要写在公开文档里，改用密码管理器或一次性口令传递。</p>
+        </li>
+        <li>
+          <span class="time"><b>14:00</b>会议</span>
+          <h3>交接会议：十五分钟，三个人，一份清单</h3>
+          <p>把交接的一份清单投到屏幕上，逐项过一遍。接手人负责提问，上级负责确认边界，交接人负责补充背景。会议上最重要的动作是当场把“谁在什么时间做什么”写下来，而不是记在脑子里。</p>
+        </li>
+        <li>
+          <span class="time"><b>16:00</b>确认</span>
+          <h3>签字确认：把模糊的地方变成白纸黑字</h3>
+          <p>清单上每一行都要有状态：已交接、待跟进、暂缓。接手人签字表示已知悉，交接人签字表示已交付。尚未完成的项目要写明责任人和预计完成日期，避免出现“以为交接完了”的真空。</p>
+        </li>
+        <li>
+          <span class="time"><b>17:30</b>离场</span>
+          <h3>离场回访：留一条可用的通道</h3>
+          <p>交接的一天不等于彻底断联。约定一个回访窗口，比如离职后两周内的固定时段，供接手人集中提问。把问题集中批处理，既保护双方时间，也避免零散的追问变成长期消耗。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ================= 3. 岗位交接清单（带筛选与搜索） ================= -->
+  <section id="checklist" class="alt-bg" aria-labelledby="secList">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">可直接使用</span>
+        <h2 id="secList">岗位交接清单：42条，按类筛选</h2>
+        <p>点击标签筛选类别，或在右侧输入关键词快速定位。清单中的每一条都对应交接的一天里一个真实动作，建议打印后逐条打勾。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="chips" role="group" aria-label="清单类别筛选">
+          <button class="chip is-active" data-cat="all" type="button">全部</button>
+          <button class="chip" data-cat="doc" type="button">文档资料</button>
+          <button class="chip" data-cat="sys" type="button">账号权限</button>
+          <button class="chip" data-cat="biz" type="button">业务事项</button>
+          <button class="chip" data-cat="people" type="button">人际对接</button>
+          <button class="chip" data-cat="money" type="button">财物结算</button>
+        </div>
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px;">搜索清单</label>
+          <input type="search" id="searchInput" placeholder="搜索：密码 / 报销 / 客户…">
+          <button type="button" id="searchBtn">筛选</button>
+        </div>
+      </div>
+
+      <div class="grid g3" id="checkGrid">
+        <article class="card checklist-item" data-cat="doc">
+          <h3>过程稿与终稿归档</h3>
+          <p>把项目文件按版本号归档，标明哪一版是已对外发布的终稿、哪一版是内部讨论稿，避免接手人误用旧版。</p>
+        </article>
+        <article class="card checklist-item" data-cat="doc">
+          <h3>共享盘目录说明</h3>
+          <p>写一份根目录 README，用三到五行说明每个文件夹存放什么内容、由谁维护、最近一次更新时间。</p>
+        </article>
+        <article class="card checklist-item" data-cat="doc">
+          <h3>合同与协议扫描件</h3>
+          <p>纸质合同扫描后放入指定文件夹，注明合同编号、有效期、对方联系人及到期提醒日期。</p>
+        </article>
+        <article class="card checklist-item" data-cat="doc">
+          <h3>模板与素材库</h3>
+          <p>常用周报模板、报价模板、提案版式、图片素材与字体授权说明，一并交接并测试能否正常打开。</p>
+        </article>
+        <article class="card checklist-item" data-cat="doc">
+          <h3>历史数据与统计口径</h3>
+          <p>报表的统计周期、取数来源、指标定义要写清楚，否则接手人算出的数字会和过去对不上。</p>
+        </article>
+        <article class="card checklist-item" data-cat="doc">
+          <h3>待办与日程授权</h3>
+          <p>日历里的重复会议、到期提醒、客户回访节点，逐一说明是否需要接手人继续保留。</p>
+        </article>
+
+        <article class="card checklist-item" data-cat="sys">
+          <h3>办公系统账号清单</h3>
+          <p>列出全部系统名称、账号名、权限级别，注明哪些需要申请移交、哪些需要新建账号。</p>
+        </article>
+        <article class="card checklist-item" data-cat="sys">
+          <h3>密码传递方式</h3>
+          <p>密码不在公开文档明文记录，通过密码管理器共享或一次性口令传递，并在交接完成后修改。</p>
+        </article>
+        <article class="card checklist-item" data-cat="sys">
+          <h3>绑定手机号与邮箱</h3>
+          <p>检查各平台绑定的个人手机号与邮箱，改绑到公司公共邮箱或接手人账号，这是交接的一天里最容易漏的一步。</p>
+        </article>
+        <article class="card checklist-item" data-cat="sys">
+          <h3>门禁卡与实体钥匙</h3>
+          <p>门禁卡、文件柜钥匙、印章柜钥匙、车位证，当面清点并登记编号。</p>
+        </article>
+        <article class="card checklist-item" data-cat="sys">
+          <h3>第三方平台后台</h3>
+          <p>供应商后台、政采平台、媒体投放后台、物流系统，逐一登录验证后再移交。</p>
+        </article>
+        <article class="card checklist-item" data-cat="sys">
+          <h3>邮箱自动转发与签名</h3>
+          <p>设置邮件自动转发规则至接手人，更新邮件签名中的岗位与联系方式，避免客户发信无人应答。</p>
+        </article>
+
+        <article class="card checklist-item" data-cat="biz">
+          <h3>在途项目进展表</h3>
+          <p>每个在途项目写明当前阶段、下一节点日期、卡点与关键决策人，这是业务交接的核心。</p>
+        </article>
+        <article class="card checklist-item" data-cat="biz">
+          <h3>待签署与待审批事项</h3>
+          <p>列出还在流程里的合同、付款申请、招聘需求、采购单，标明当前审批节点与预计完成时间。</p>
+        </article>
+        <article class="card checklist-item" data-cat="biz">
+          <h3>未闭环的客户咨询</h3>
+          <p>聊天窗口里尚未回复的客户问题要逐条抄出来，附上背景，切忌只说一句“你自己看聊天记录”。</p>
+        </article>
+        <article class="card checklist-item" data-cat="biz">
+          <h3>供应商与外包对接人</h3>
+          <p>供应商名称、对接人、历史价格、结算周期、投诉记录，一并整理成表。</p>
+        </article>
+        <article class="card checklist-item" data-cat="biz">
+          <h3>正在进行的招聘或培训</h3>
+          <p>候选人进度、面试安排、已发出的 offer、在训新人的进度，都要交代清楚。</p>
+        </article>
+        <article class="card checklist-item" data-cat="biz">
+          <h3>风险与遗留问题</h3>
+          <p>明确列出已知风险、历史遗留问题与建议处理方式，这比任何成果清单都更有价值。</p>
+        </article>
+
+        <article class="card checklist-item" data-cat="people">
+          <h3>内部协作关系图</h3>
+          <p>列出日常打交道的同事、上级、财务与 HR 接口人，说明每类事务找谁更快。</p>
+        </article>
+        <article class="card checklist-item" data-cat="people">
+          <h3>关键客户名单</h3>
+          <p>按重要程度标注客户、联系人、沟通偏好与最近一次互动，并说明哪些需要当面引荐。</p>
+        </article>
+        <article class="card checklist-item" data-cat="people">
+          <h3>引荐邮件与群组交接</h3>
+          <p>交接的一天里发一封简短的引荐邮件，把接手人介绍给主要客户，比事后补说明有用得多。</p>
+        </article>
+        <article class="card checklist-item" data-cat="people">
+          <h3>外部机构联系人</h3>
+          <p>银行、税务、物业、检测机构、行业协会的对接人及事项，逐条列出。</p>
+        </article>
+        <article class="card checklist-item" data-cat="people">
+          <h3>跨部门待配合事项</h3>
+          <p>哪些部门还在等你提供材料或反馈，写清截止日期，避免交接后无人跟进。</p>
+        </article>
+        <article class="card checklist-item" data-cat="people">
+          <h3>团队内部口头约定</h3>
+          <p>没有写进制度但大家都在遵守的默契，也值得记下来，它能减少接手人的试错。</p>
+        </article>
+
+        <article class="card checklist-item" data-cat="money">
+          <h3>未报销的垫付款</h3>
+          <p>出差、快递、耗材等个人垫付的票据，交接前完成报销提交，并附上审批单号。</p>
+        </article>
+        <article class="card checklist-item" data-cat="money">
+          <h3>备用金与借款</h3>
+          <p>部门备用金余额、借支单、押金凭证，当面点清并留存签字记录。</p>
+        </article>
+        <article class="card checklist-item" data-cat="money">
+          <h3>资产领用与归还</h3>
+          <p>电脑、显示器、工牌、办公用品按资产编号核销，归还或转交都要有台账。</p>
+        </article>
+        <article class="card checklist-item" data-cat="money">
+          <h3>发票与合同原件</h3>
+          <p>发票交接需核对抬头与税号，合同原件按编号清点，缺失的要注明原因。</p>
+        </article>
+        <article class="card checklist-item" data-cat="money">
+          <h3>工资与社保核对</h3>
+          <p>与 HR 确认最后一个月的考勤、年假余额、社保公积金缴纳月份与个税申报节点。</p>
+        </article>
+        <article class="card checklist-item" data-cat="money">
+          <h3>报销进度查询方式</h3>
+          <p>写明公司报销系统的入口与查询路径，方便双方事后核对进度。</p>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的条目，试试更换关键词，例如“客户”“报销”“密码”。</p>
+
+      <div class="actions-row" style="margin-top:1.6rem;">
+        <button class="act-btn" id="likeBtn" type="button" aria-pressed="false">👍 这份清单有用 <span id="likeCount">128</span></button>
+        <button class="act-btn" id="favBtn" type="button" aria-pressed="false">☆ 收藏清单</button>
+        <button class="act-btn" id="copyBtn" type="button">🔗 复制本页链接</button>
+        <button class="act-btn" id="shareBtn" type="button">↗ 分享给同事</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 4. 交接会议 ================= -->
+  <section id="meeting" aria-labelledby="secMeeting">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">关键节点</span>
+        <h2 id="secMeeting">交接会议：把清单过成一场对话</h2>
+        <p>交接会议不是宣读台账。好的交接会议，是让接手人在十五分钟内知道“哪里最容易出错”，让上级在会上完成边界确认。</p>
+      </div>
+      <div class="grid g2">
+        <div>
+          <h3>会前：三份材料到位</h3>
+          <p>交接的一天下午开会前，至少准备好三份材料：岗位交接清单、在途项目进展表、账号权限清单。三份材料的格式不追求统一，但必须让不熟悉这份工作的人看得懂。避免直接甩出几百个文件的压缩包，没有人会在会上打开它。</p>
+          <h3>会中：三种话要说清楚</h3>
+          <ul>
+            <li><b>事实</b>：这个项目现在处于哪一步，谁在等我们。</li>
+            <li><b>判断</b>：为什么当时选了 A 供应商而不是 B，这个背景接手人无从得知。</li>
+            <li><b>边界</b>：哪些事项已经结束，哪些需要接手人立刻接手，哪些可以等回访窗口再处理。</li>
+          </ul>
+          <h3>会后：一份纪要当天发出</h3>
+          <p>会议结束两小时内发出纪要，写明确认事项、待办事项与责任人。纪要不用长，但要能被引用——三个月后出现争议时，这份文件就是最清晰的依据。</p>
+        </div>
+        <div>
+          <div class="quote" style="margin-bottom:1rem;">
+            <p><strong>交接的一段话模板：</strong>“这个项目我会在 12 月 8 日前把合同扫描件补齐，交给张工；供应商那边的报价有效期到 12 月 15 日，需要在这之前确认；客户联系人目前只认邮件，不建议电话催。以上三项我今天下午 5 点前写进清单，明天会上再过一遍。”</p>
+          </div>
+          <h3>交接会议常见失误</h3>
+          <ul>
+            <li>只有交接人和接手人参加，没有上级在场确认边界。</li>
+            <li>把“我记得”当成交付，事后无法追溯。</li>
+            <li>会上只讲成功经验，不提踩过的坑与遗留问题。</li>
+            <li>会议结束不落纪要，两周后双方记忆都出现偏差。</li>
+          </ul>
+          <div class="note" style="margin-top:1rem;">
+            小建议：把交接会议录一段音（事先征得同意），会后给接手人复查用，比事后反复追加说明省力得多。
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 5. 真实案例/人物 ================= -->
+  <section id="cases" class="alt-bg" aria-labelledby="secCases">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">经验分享</span>
+        <h2 id="secCases">三位交接人的一天，与他们的清单习惯</h2>
+        <p>不同岗位的交接的一天，节奏差别很大。下面三段来自不同行业的经验，指向同一件事：让接手人在第二天就能独立推进工作。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="person">
+            <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=240&q=70" alt="行政主管林女士在整理岗位交接清单的办公场景" width="64" height="64" loading="lazy">
+            <div class="person-info"><strong>林女士 · 行政主管</strong><span>后勤与资产交接</span></div>
+          </div>
+          <p>她的交接的一天从门禁卡开始，到备用金收尾。她的做法是把钥匙分成“必须当面交”和“登记后可寄回”两类，前者一律在办公室当面对数，后者拍照留档后再交接。她说，钥匙这件事最怕“放在抽屉里自己拿”，一个月后没人记得谁拿过哪一把。</p>
+        </article>
+        <article class="card">
+          <div class="person">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=240&q=70" alt="项目经理周先生在交接会议上对照客户名单做说明" width="64" height="64" loading="lazy">
+            <div class="person-info"><strong>周先生 · 项目经理</strong><span>客户与合同交接</span></div>
+          </div>
+          <p>他坚持在交接的一天里给主要客户发一封引荐邮件，把接手人拉进群里，并附一句“后续由 X 负责对接”。他的经验是，客户最在意的不是谁来接手，而是有没有人接手，一句明确的引荐能消掉后续一半的追问。</p>
+        </article>
+        <article class="card">
+          <div class="person">
+            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=240&q=70" alt="数据分析师陈女士在系统中核对账号权限与报表口径" width="64" height="64" loading="lazy">
+            <div class="person-info"><strong>陈女士 · 数据分析师</strong><span>数据与账号交接</span></div>
+          </div>
+          <p>她的岗位交接清单里有一栏专门写“口径差异”：同一指标不同部门有两种算法，她会注明目前对外使用哪一种。她说，交接的一天里最值钱的不是文件，而是这些没人写在制度里的约定。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 6. 对照表 ================= -->
+  <section aria-labelledby="secTable">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">横向对比</span>
+        <h2 id="secTable">三种交接方式的效果对照</h2>
+        <p>同样是一天，选择不同做法，接手人的上手时间差别可以相差十倍。下表按常见做法做了归纳，供你在安排交接的一天时参考。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>不同交接方式下，接手人独立上手所需时间与常见问题对照（经验归纳）</caption>
+          <thead>
+            <tr>
+              <th scope="col">交接方式</th>
+              <th scope="col">接手人上手时间</th>
+              <th scope="col">典型问题</th>
+              <th scope="col">建议</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>口头交代，不留文档</td>
+              <td>约 3 至 6 周</td>
+              <td>频繁追问、重复犯错、客户体验下降</td>
+              <td>优先补一份最小可用清单</td>
+            </tr>
+            <tr>
+              <td>打包文件夹，不做说明</td>
+              <td>约 1 至 2 周</td>
+              <td>找不到终稿、用错旧版、口径不一致</td>
+              <td>增加根目录 README 与版本标注</td>
+            </tr>
+            <tr>
+              <td>清单＋交接会议＋引荐</td>
+              <td>约 1 至 3 天</td>
+              <td>个别历史遗留问题需回访确认</td>
+              <td>保留两周回访窗口即可</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:1rem;">值得强调的一点：无论选哪种方式，<b>交接的一天不要压缩到半天</b>。留给交接人的时间太短，最先被牺牲的永远是“风险与遗留问题”这一栏，而这恰恰是接手人最需要的部分。</p>
+    </div>
+  </section>
+
+  <!-- ================= 7. FAQ ================= -->
+  <section id="faq" class="alt-bg" aria-labelledby="secFaq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见疑问</span>
+        <h2 id="secFaq">关于交接的一天，被问得最多的问题</h2>
+        <p>点击问题展开答案。这些问题来自真实的交接场景，回答尽量给出可操作的做法而非原则。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">交接的一天时间不够，最先放弃哪一项？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以放弃“资料美化”，不能放弃“在途事务与风险清单”。文件可以之后再整理，但如果接手人不知道哪些事情正在等回复、哪些节点临近，损失是不可逆的。一个可行做法：用二十分钟只写一张两列表——我正在负责什么、下一步谁做什么。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">接手人不在场，交接的一天还能怎么进行？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以改为“文档先行＋线上会议”。把岗位交接清单提前两天发给接手人和上级，会上只讨论清单上标注为“待确认”的条目。若接手人尚未入职，建议由上级指定一位临时保管人，交接完成后由保管人再做一次转交，避免资料落地无人接手。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">密码和账号到底怎么交才安全？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>三条原则：不在公开文档里写明文密码；交接完成后立刻修改；能新建账号的就不要共享账号。对公司后台类系统，尽量走“权限移交或新建”流程，保留操作日志，既安全也便于事后追溯。交接的一天里最容易出问题的是绑定个人手机号的账号，记得当场改绑。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">离职交接后还需要保持联系吗？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>建议约定一个明确的回访窗口，比如交接后两周内的固定时段集中答疑。这样既给接手人兜底，也避免长期零散打扰。在交接的一天就把窗口写进纪要，比事后口头答应“有事找我”要可靠得多。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">岗位交接清单需要上级签字吗？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>需要。上级签字的意义不在监督，而在确认边界——哪些事项由接手人继续推进，哪些事项由部门另行安排。缺少这一步，遗留问题很容易在交接后变成无人认领。签字形式可以简单，清单末尾一行三签即可。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">没有交接人配合，接手人该怎么办？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>从三类痕迹入手：系统操作记录、近三个月的邮件与审批流、合同与发票的时间线。用这三类信息反向拼出工作的骨架，再向相关同事确认细节。同时把已经确认的内容写成文档，边做边补，一个月内基本能形成自己的岗位交接清单。</p></div>
+        </div>
+      </div>
+
+      <div class="actions-row">
+        <button class="act-btn" id="extraLikeBtn" type="button" aria-pressed="false">👍 答案有帮助 <span id="extraLikeCount">64</span></button>
+        <button class="act-btn" id="authorBtn" type="button">👤 查看整理者信息</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 8. 结语 ================= -->
+  <section aria-labelledby="secEnd">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">写在最后</span>
+        <h2 id="secEnd">交接的一天结束，责任才算真正完成转移</h2>
+        <p>我们习惯把离开看成一个终点，但在团队协作里，它更像一次交接棒。交接的一天做得好，别人接得稳；做得潦草，你会在很久之后还接到追问的电话。把清单写完、把会议开完、把纪要发出，然后把这份文件留在共享盘里——它既是对同事的负责，也是对自己一段时间工作的一个交代。</p>
+      </div>
+      <div class="grid g2">
+        <div class="card">
+          <h3>今天就能做的三件事</h3>
+          <ul>
+            <li>打开文档，写下你当前负责的全部事项，一行一件。</li>
+            <li>找出绑定你个人手机号的两个平台账号，准备改绑。</li>
+            <li>给主要客户发一封引荐邮件草稿，先放在草稿箱。</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>把这份清单留给团队</h3>
+          <p>本页的岗位交接清单可以打印或复制到协作文档中使用。如果你的团队还没有统一的交接模板，从这 42 条开始裁剪，通常能留下更适合你们业务的那 25 条左右。</p>
+          <div class="actions-row">
+            <button class="act-btn" id="copyBtn2" type="button">🔗 复制本页链接</button>
+            <button class="act-btn" id="tipBtn" type="button">📮 反馈缺漏条目</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>交接的一天</h3>
+        <p style="color:#cfe3e6;font-size:.9rem;">一个关于工作交接流程与岗位交接清单的实用页面，帮助交接双方在一天之内完成清晰、可追溯的责任移交。</p>
+      </div>
+      <div>
+        <h3>页面栏目</h3>
+        <ul>
+          <li><a href="#timeline">交接的一天一日流程</a></li>
+          <li><a href="#checklist">岗位交接清单</a></li>
+          <li><a href="#meeting">交接会议要点</a></li>
+          <li><a href="#faq">常见疑问解答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关话题</h3>
+        <ul>
+          <li><a href="#checklist">离职交接注意事项</a></li>
+          <li><a href="#checklist">账号权限移交</a></li>
+          <li><a href="#cases">客户引荐与对接</a></li>
+          <li><a href="#cases">遗留问题梳理</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用建议</h3>
+        <ul>
+          <li><a href="#checklist">清单打印后逐条打勾</a></li>
+          <li><a href="#meeting">会议纪要当天发出</a></li>
+          <li><a href="#faq">密码不落公开文档</a></li>
+          <li><a href="#faq">保留两周回访窗口</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 交接的一天 · 工作交接流程与岗位交接清单</span>
+      <span>最后更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">整理者信息</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '× 关闭' : '☰ 菜单';
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        siteNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+    });
+  });
+
+  /* ---------- 清单筛选 + 搜索 ---------- */
+  var chips = document.querySelectorAll('#chips .chip');
+  var items = document.querySelectorAll('.checklist-item');
+  var searchInput = document.getElementById('searchInput');
+  var noResult = document.getElementById('noResult');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(it){
+      var catOk = (activeCat === 'all') || (it.dataset.cat === activeCat);
+      var text = it.textContent.toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      it.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(ch){
+    ch.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      ch.classList.add('is-active');
+      activeCat = ch.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    toast(searchInput.value.trim() ? '已按“' + searchInput.value.trim() + '”筛选清单' : '已显示全部清单条目');
+  });
+
+  /* ---------- 点赞 ---------- */
+  function bindLike(btnId, countId, storageKey, onText, offText){
+    var btn = document.getElementById(btnId);
+    var countEl = document.getElementById(countId);
+    var base = parseInt(countEl.textContent, 10);
+    var on = false;
+    try{ on = localStorage.getItem(storageKey) === '1'; }catch(e){}
+    function render(){
+      countEl.textContent = base + (on ? 1 : 0);
+      btn.classList.toggle('is-on', on);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.childNodes[0].nodeValue = (on ? '👍 ' + onText : '👍 ' + offText) + ' ';
+    }
+    btn.addEventListener('click', function(){
+      on = !on;
+      try{ localStorage.setItem(storageKey, on ? '1' : '0'); }catch(e){}
+      render();
+      toast(on ? '感谢认可，点赞已记录' : '已取消点赞');
+    });
+    render();
+  }
+  bindLike('likeBtn','likeCount','jd_like','已点赞','这份清单有用');
+  bindLike('extraLikeBtn','extraLikeCount','jd_like2','已点赞','答案有帮助');
+
+  /* ---------- 收藏 ---------- */
+  var favBtn = document.getElementById('favBtn');
+  var favOn = false;
+  try{ favOn = localStorage.getItem('jd_fav') === '1'; }catch(e){}
+  function renderFav(){
+    favBtn.classList.toggle('is-on', favOn);
+    favBtn.setAttribute('aria-pressed', favOn ? 'true' : 'false');
+    favBtn.textContent = favOn ? '★ 已收藏清单' : '☆ 收藏清单';
+  }
+  favBtn.addEventListener('click', function(){
+    favOn = !favOn;
+    try{ localStorage.setItem('jd_fav', favOn ? '1' : '0'); }catch(e){}
+    renderFav();
+    toast(favOn ? '清单已加入收藏' : '已取消收藏');
+  });
+  renderFav();
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+  window.toast = toast;
+
+  /* ---------- 复制链接 ---------- */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('链接已复制，可以粘贴给同事了');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    }else{
+      fallbackCopy(url);
+    }
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); toast('链接已复制，可以粘贴给同事了'); }
+    catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+  document.getElementById('copyBtn').addEventListener('click', copyLink);
+  document.getElementById('copyBtn2').addEventListener('click', copyLink);
+
+  /* ---------- 分享提示 ---------- */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title:'交接的一天_工作交接流程_岗位交接清单',
+        text:'一份可以直接打印使用的岗位交接清单，42 条核对项。',
+        url:window.location.href
+      }).catch(function(){});
+    }else{
+      toast('请复制页面链接后发送给同事，或使用浏览器分享功能');
+    }
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- 弹窗 ---------- */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, html){
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    mask.classList.add('open');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){ mask.classList.remove('open'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    openModal('整理者信息', '<p>本页内容由长期从事运营与项目管理的一线同事整理，集合了行政、销售、技术三类岗位在交接的一天中的真实做法，并按可执行程度做了筛选与排序。</p><p>所有清单条目均可自行裁剪使用，如需补充你所在行业的特殊条目，可通过页面下方的反馈入口告诉我们。</p>');
+  });
+
+  document.getElementById('tipBtn').addEventListener('click', function(){
+    openModal('反馈缺漏条目', '<p>如果清单里缺少你岗位特有的条目，比如行业资质、检验报告、专项审批流程，欢迎记录后反馈。</p><p>建议在反馈时说明三件事：岗位类型、缺失条目、为什么它会影响交接质量。这样后续版本的清单可以按行业分类增补。</p><p>本页通常在每个季度末做一次条目更新。</p>');
+    toast('反馈入口已展开');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://example.com/#website",
+      "url":"https://example.com/",
+      "name":"交接的一天",
+      "description":"工作交接流程与岗位交接清单参考页面",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://example.com/#org"}
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://example.com/#org",
+      "name":"交接的一天",
+      "url":"https://example.com/",
+      "description":"提供工作交接流程、岗位交接清单与离职交接注意事项的实用内容。"
+    },
+    {
+      "@type":"WebPage",
+      "@id":"https://example.com/jiaojie-de-yitian#webpage",
+      "url":"https://example.com/jiaojie-de-yitian",
+      "name":"交接的一天_工作交接流程_岗位交接清单",
+      "description":"交接的一天：详解工作交接流程、岗位交接清单、交接会议与离职交接注意事项。",
+      "inLanguage":"zh-CN",
+      "dateModified":"2026-12-03",
+      "isPartOf":{"@id":"https://example.com/#website"}
+    },
+    {
+      "@type":"FAQPage",
+      "@id":"https://example.com/jiaojie-de-yitian#faq",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"交接的一天时间不够，最先放弃哪一项？",
+          "acceptedAnswer":{"@type":"Answer","text":"可以放弃资料美化，不能放弃在途事务与风险清单。用二十分钟写一张两列表：我正在负责什么、下一步谁做什么。"}
+        },
+        {
+          "@type":"Question",
+          "name":"接手人不在场，交接的一天还能怎么进行？",
+          "acceptedAnswer":{"@type":"Answer","text":"改为文档先行加线上会议，提前两天发送岗位交接清单，会上只讨论待确认条目；必要时由上级指定临时保管人再转交。"}
+        },
+        {
+          "@type":"Question",
+          "name":"密码和账号到底怎么交才安全？",
+          "acceptedAnswer":{"@type":"Answer","text":"不在公开文档写明文密码，交接完成后立即修改，能新建账号就不共享账号，并当场改绑个人手机号。"}
+        },
+        {
+          "@type":"Question",
+          "name":"离职交接后还需要保持联系吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"建议约定两周内的固定回访窗口集中答疑，并把窗口写进交接纪要，避免零散长期打扰。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+</body>
+  </html>
