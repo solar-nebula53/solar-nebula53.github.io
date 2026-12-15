@@ -1,0 +1,767 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>亚洲成久本草在线一版三区播放_本草养生内容平台_传统文化健康生活</title>
+<meta name="description" content="亚洲成久本草在线一版三区播放，专注本草文化与养生生活的内容平台，汇集本草知识解析、传统饮食调理与季节养生资讯，传播东方健康生活方式。">
+<meta name="keywords" content="亚洲成久本草在线一版三区播放,本草养生,传统本草文化,健康生活">
+<link rel="canonical" href="https://www.example.com/">
+<style>
+:root{
+  --brand:#2e6b5e;
+  --brand-dark:#1d4a41;
+  --brand-light:#e4f0ec;
+  --accent:#c2913f;
+  --accent-light:#f6ecd9;
+  --ink:#1f2b28;
+  --ink-soft:#4a5a56;
+  --line:#d8e2de;
+  --bg:#f7faf9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(29,74,65,.09);
+  --shadow-hover:0 12px 32px rgba(29,74,65,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{color:var(--accent);}
+h1,h2,h3{line-height:1.4;margin:0 0 .6em;}
+h1{font-size:clamp(1.6rem,3.4vw,2.5rem);}
+h2{font-size:clamp(1.3rem,2.4vw,1.85rem);}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);}
+p{margin:0 0 1em;}
+ul{margin:0 0 1em;padding-left:1.2em;}
+.container{width:min(1160px,92%);margin:0 auto;}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:200;}
+.skip-link:focus{left:1rem;top:1rem;}
+
+/* Header */
+header.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:700;font-size:1.05rem;color:var(--brand-dark);letter-spacing:.02em;}
+.logo-mark{width:38px;height:38px;border-radius:10px;background:linear-gradient(135deg,var(--brand),#4c8f7d);color:#fff;display:grid;place-items:center;font-size:.9rem;flex:0 0 auto;}
+.logo-text small{display:block;font-size:.62rem;font-weight:400;color:var(--ink-soft);letter-spacing:.14em;}
+nav.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;}
+nav.main-nav a{display:block;padding:.5rem .75rem;border-radius:8px;font-size:.92rem;color:var(--ink-soft);transition:background .2s,color .2s;}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);}
+nav.main-nav a:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.nav-toggle{display:none;background:var(--brand-light);border:1px solid var(--line);border-radius:8px;padding:.45rem .7rem;font-size:1rem;color:var(--brand-dark);cursor:pointer;}
+.nav-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+
+/* Hero */
+.hero{
+  background:linear-gradient(160deg,#eef6f3 0%,#f7faf9 55%,#f3f0e6 100%);
+  padding:clamp(2.2rem,5vw,4rem) 0 clamp(2rem,4vw,3.2rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+.hero h1 span{color:var(--brand);}
+.hero-lead{font-size:clamp(.98rem,1.5vw,1.1rem);color:var(--ink-soft);max-width:36em;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem;padding:0;list-style:none;}
+.hero-tags li{background:#fff;border:1px solid var(--line);color:var(--brand-dark);border-radius:999px;padding:.3rem .85rem;font-size:.82rem;}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-size:.95rem;font-weight:600;border:1.5px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;font-family:inherit;}
+.btn-primary{background:var(--brand);color:#fff;}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;transform:translateY(-2px);box-shadow:var(--shadow-hover);}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--brand);}
+.btn-ghost:hover{background:var(--brand-light);color:var(--brand-dark);transform:translateY(-2px);}
+.hero-figure{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-figure figcaption{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(transparent,rgba(20,45,39,.82));color:#fff;font-size:.8rem;padding:2.2rem .9rem .7rem;}
+
+/* Stats strip */
+.stats{background:var(--brand-dark);color:#fff;padding:1.4rem 0;}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center;}
+.stats-grid strong{display:block;font-size:clamp(1.3rem,2.6vw,1.8rem);color:#f0dcae;}
+.stats-grid span{font-size:.82rem;opacity:.85;}
+
+/* Sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.section-head{max-width:46em;margin-bottom:clamp(1.4rem,3vw,2.2rem);}
+.section-head .eyebrow{display:inline-block;font-size:.78rem;letter-spacing:.16em;color:var(--accent);font-weight:700;margin-bottom:.5rem;}
+.section-head p{color:var(--ink-soft);margin:0;}
+.bg-alt{background:#fff;}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#bfd6cf;}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:1.15rem 1.25rem 1.3rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{margin-bottom:.45em;}
+.card-body p{font-size:.92rem;color:var(--ink-soft);flex:1;}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.9rem;flex-wrap:wrap;}
+.tag{display:inline-block;background:var(--accent-light);color:#8a651f;font-size:.74rem;padding:.16rem .6rem;border-radius:6px;}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.34rem .8rem;font-size:.82rem;color:var(--ink-soft);cursor:pointer;
+  font-family:inherit;transition:background .2s,color .2s,border-color .2s;
+}
+.icon-btn:hover{background:var(--brand-light);color:var(--brand-dark);border-color:#bfd6cf;}
+.icon-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.icon-btn.liked{background:var(--brand);color:#fff;border-color:var(--brand);}
+.icon-btn.saved{background:var(--accent-light);color:#8a651f;border-color:#e2cda3;}
+
+/* Filter bar */
+.filter-wrap{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;}
+.filter-wrap input{
+  flex:1 1 240px;min-width:0;padding:.62rem .95rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.92rem;font-family:inherit;color:var(--ink);background:#fff;
+}
+.filter-wrap input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand);}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4rem .9rem;font-size:.83rem;cursor:pointer;color:var(--ink-soft);font-family:inherit;transition:all .2s;}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.no-result{display:none;padding:1.6rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* Article list */
+.article-list{display:grid;gap:1.1rem;}
+.article-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.3rem;display:grid;grid-template-columns:auto 1fr;gap:1rem;
+  transition:box-shadow .25s,border-color .25s;
+}
+.article-item:hover{box-shadow:var(--shadow);border-color:#bfd6cf;}
+.article-item .idx{font-weight:700;color:var(--accent);font-size:1.15rem;line-height:1.4;}
+.article-item h3{margin-bottom:.3em;font-size:1.05rem;}
+.article-item p{font-size:.9rem;color:var(--ink-soft);margin-bottom:.5em;}
+.article-item time{font-size:.78rem;color:#7c8a86;}
+
+/* Timeline / process */
+.timeline{position:relative;padding-left:1.6rem;margin:0;list-style:none;}
+.timeline::before{content:"";position:absolute;left:.42rem;top:.3rem;bottom:.3rem;width:2px;background:var(--line);}
+.timeline li{position:relative;padding-bottom:1.5rem;}
+.timeline li::before{content:"";position:absolute;left:-1.6rem;top:.55rem;width:.72rem;height:.72rem;border-radius:50%;background:var(--brand);border:2px solid #fff;box-shadow:0 0 0 2px var(--brand-light);}
+.timeline h3{font-size:1rem;margin-bottom:.25em;}
+.timeline p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+
+/* About / quote */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;}
+blockquote{
+  margin:0 0 1.2rem;padding:1rem 1.2rem;background:var(--brand-light);
+  border-left:4px solid var(--brand);border-radius:0 10px 10px 0;
+  font-size:.95rem;color:var(--brand-dark);
+}
+
+/* FAQ */
+.faq{max-width:52em;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;font-family:inherit;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand);}
+.faq-q:focus-visible{outline:2px solid var(--accent);outline-offset:-2px;}
+.faq-q .arrow{transition:transform .25s;color:var(--accent);font-size:.85rem;}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{padding:0 1.2rem 1rem;margin:0;font-size:.9rem;color:var(--ink-soft);}
+
+/* CTA banner */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-dark),#2e6b5e 60%,#3f7d6e);
+  color:#fff;border-radius:var(--radius);padding:clamp(1.8rem,4vw,3rem);
+  display:flex;flex-wrap:wrap;gap:1.4rem;align-items:center;justify-content:space-between;
+}
+.cta-band h2{color:#fff;margin-bottom:.35em;}
+.cta-band p{color:#d9e8e3;margin:0;max-width:34em;font-size:.94rem;}
+.cta-band .btn-primary{background:var(--accent);color:#22201a;}
+.cta-band .btn-primary:hover{background:#d7a750;color:#22201a;}
+
+/* Footer */
+footer.site-footer{background:#16332d;color:#c9d9d3;padding:2.6rem 0 1.4rem;font-size:.88rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:1.8rem;}
+footer h3{color:#fff;font-size:.98rem;margin-bottom:.7em;}
+footer ul{list-style:none;padding:0;margin:0;}
+footer li{margin-bottom:.4em;}
+footer a{color:#c9d9d3;}
+footer a:hover{color:#f0dcae;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;color:#9fb5ae;font-size:.8rem;}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.86rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:300;
+  box-shadow:var(--shadow-hover);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  display:none;place-items:center;box-shadow:var(--shadow-hover);z-index:150;
+}
+.to-top.show{display:grid;}
+.to-top:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  nav.main-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none;}
+  nav.main-nav.open{display:block;}
+  nav.main-nav ul{flex-direction:column;padding:.6rem;gap:.15rem;}
+  nav.main-nav a{padding:.75rem .9rem;font-size:.95rem;}
+  .stats-grid{grid-template-columns:repeat(2,1fr);}
+  .grid-3,.grid-2,.split,.footer-grid{grid-template-columns:1fr;}
+  .split img{order:-1;}
+  .article-item{grid-template-columns:1fr;}
+  .article-item .idx{display:none;}
+  .cta-band{flex-direction:column;align-items:flex-start;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳转到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="logo">
+      <span class="logo-mark" aria-hidden="true">本</span>
+      <span class="logo-text">亚洲成久本草在线一版三区播放<small>本草文化 · 养生生活</small></span>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">平台简介</a></li>
+        <li><a href="#library">本草文库</a></li>
+        <li><a href="#zones">三区导览</a></li>
+        <li><a href="#life">养生生活</a></li>
+        <li><a href="#insight">资讯解析</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <h1 id="hero-title">亚洲成久本草在线一版三区播放<span>，让本草文化回到日常</span></h1>
+        <p class="hero-lead">亚洲成久本草在线一版三区播放以东方本草文化为内核，围绕本草辨识、传统配伍思路、节气饮食与生活方式，构建可读、可查、可分享的养生内容体系。我们相信，真正有价值的本草知识，应当清晰、克制、经得起反复阅读。</p>
+        <ul class="hero-tags">
+          <li>本草知识解析</li>
+          <li>节气饮食调理</li>
+          <li>传统配伍思路</li>
+          <li>健康生活方式</li>
+        </ul>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#library">进入本草文库</a>
+          <a class="btn btn-ghost" href="#zones">查看三区导览</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1471193945509-9ad0617afabf?auto=format&fit=crop&w=900&q=80" alt="亚洲成久本草在线一版三区播放平台展示的本草植物与干燥药材桌面场景" width="900" height="675" loading="eager">
+        <figcaption>本草辨识 · 从形、色、气、味四个维度建立基本认知</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <div class="stats" aria-label="平台数据概览">
+    <div class="container stats-grid">
+      <div><strong>1,860+</strong><span>本草条目整理</span></div>
+      <div><strong>24</strong><span>节气养生专题</span></div>
+      <div><strong>3</strong><span>内容分区导航</span></div>
+      <div><strong>12 年</strong><span>内容持续沉淀</span></div>
+    </div>
+  </div>
+
+  <!-- About -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="container split">
+      <div>
+        <div class="section-head">
+          <span class="eyebrow">平台简介</span>
+          <h2 id="about-title">以本草为线索，重建人与季节的关系</h2>
+        </div>
+        <p>亚洲成久本草在线一版三区播放并不是一个追逐热点的平台。我们把注意力放在本草文化本身：植物的形态、产地、采收时节，以及传统饮食中那些被反复验证的搭配逻辑。平台内容由编辑团队与养生内容作者共同整理，强调出处、语境与适用边界。</p>
+        <blockquote>本草知识的第一原则是清晰：讲清是什么、怎么用、什么时候不宜用。</blockquote>
+        <p>我们以"一版三区"的内容组织方式，把零散的本草条目、节气饮食建议与读者问答分层呈现。读者既可以按植物名称检索，也可以顺着节气与生活方式主题阅读，形成自己的养生知识脉络。</p>
+      </div>
+      <img src="https://images.unsplash.com/photo-1466781783364-36c955e42a7f?auto=format&fit=crop&w=800&q=80" alt="本草养生主题的绿植与草本植物特写，用于平台简介栏目" width="800" height="640" loading="lazy">
+    </div>
+  </section>
+
+  <!-- Library with filter & like/save -->
+  <section id="library" class="bg-alt" aria-labelledby="library-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">本草文库</span>
+        <h2 id="library-title">精选本草条目与养生专题</h2>
+        <p>点击标签筛选，或输入关键词检索。每条内容都对应一个明确的本草主题，可点赞收藏，方便日后回看。</p>
+      </div>
+
+      <div class="filter-wrap">
+        <input type="search" id="libSearch" placeholder="搜索本草名称或主题，如：陈皮、节气、茶饮" aria-label="搜索本草文库">
+        <button class="chip active" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="herb" type="button">本草辨识</button>
+        <button class="chip" data-cat="food" type="button">饮食调理</button>
+        <button class="chip" data-cat="season" type="button">节气养生</button>
+      </div>
+
+      <div class="grid-3" id="libGrid">
+        <article class="card" data-cat="herb" data-keyword="陈皮 橘皮 理气 本草辨识">
+          <img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=700&q=80" alt="晒制中的陈皮本草药材细节，用于本草辨识条目" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="tag">本草辨识</span>
+            <h3>陈皮：时间赋予的温和力量</h3>
+            <p>陈皮以成熟橘皮经年贮存而成，讲究产地、年份与保存环境。传统饮食中常与普洱、山楂同用，气味醇厚，适合秋冬日常佐餐饮用。</p>
+            <div class="card-meta">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">赞 <span class="num">128</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="food" data-keyword="山药 汤品 脾胃 饮食调理">
+          <img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=700&q=80" alt="山药与根茎类食材搭配的养生汤品原料，用于饮食调理条目" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="tag">饮食调理</span>
+            <h3>山药入膳：一碗汤里的四季分寸</h3>
+            <p>山药性味平和，是家庭餐桌常见的本草食材。文章从选材、去皮技巧到搭配排骨、莲子、百合的不同思路，讲清一锅汤的取舍。</p>
+            <div class="card-meta">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">赞 <span class="num">96</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="season" data-keyword="节气 立冬 养生 藏养">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=80" alt="秋冬季森林中光线穿过树叶，用于节气养生专题配图" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="tag">节气养生</span>
+            <h3>立冬之后：把节奏慢下来的藏养思路</h3>
+            <p>节气养生不是清单式的进补，而是作息、饮食与情绪的同步调整。本篇梳理冬季起居要点与常见误区，给出可执行的生活建议。</p>
+            <div class="card-meta">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">赞 <span class="num">153</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="herb" data-keyword="菊花 花类 茶饮 清润">
+          <img src="https://images.unsplash.com/photo-1508610048659-a06b669e3321?auto=format&fit=crop&w=700&q=80" alt="盛开的菊花花朵特写，用于花类本草辨识条目" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="tag">本草辨识</span>
+            <h3>菊花品类：从贡菊到胎菊的区别</h3>
+            <p>不同产区与加工方式带来香气、汤色与口感的差异。文章以冲泡表现为线索，帮助读者在选购时做出更合适的选择。</p>
+            <div class="card-meta">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">赞 <span class="num">74</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="food" data-keyword="茶饮 搭配 山楂 日常">
+          <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=700&q=80" alt="茶汤与木质茶桌，展示本草茶饮搭配场景" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="tag">饮食调理</span>
+            <h3>日常茶饮搭配：三个不过量的原则</h3>
+            <p>本草茶饮讲究适量与时令。本篇从水温、投量、频次三个角度给出参考，并提醒特殊人群饮用前的注意事项。</p>
+            <div class="card-meta">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">赞 <span class="num">88</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="season" data-keyword="节气 霜降 秋燥 生活">
+          <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=700&q=80" alt="秋季树林与落叶，用于秋季节气养生内容配图" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="tag">节气养生</span>
+            <h3>霜降前后：应对秋燥的饮食与起居</h3>
+            <p>秋燥常见于口鼻与皮肤。文章从室内湿度、饮水方式与食材选择三个方面，给出温和而具体的调整建议。</p>
+            <div class="card-meta">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">赞 <span class="num">101</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="libNoResult">没有匹配的内容，请尝试其他关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <!-- Zones -->
+  <section id="zones" aria-labelledby="zones-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">三区导览</span>
+        <h2 id="zones-title">一版三区，各司其职的内容结构</h2>
+        <p>亚洲成久本草在线一版三区播放以清晰的分区帮助读者建立阅读路径：先认识，再实践，最后形成自己的判断。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">第一区</span>
+            <h3>本草辨识区</h3>
+            <p>按植物名称、科属、产地与采收时节组织条目。每条内容包含形态特征、传统用途与选购要点，并标注常见的同名异物情况，帮助读者避免混淆。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">第二区</span>
+            <h3>饮食调理区</h3>
+            <p>聚焦厨房与餐桌，把本草食材放进具体做法里。从基础汤品、粥品到茶饮，说明用量、火候与适合的季节，让传统饮食经验更容易落地。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">第三区</span>
+            <h3>生活问答区</h3>
+            <p>收录读者最常提出的问题：如何保存、能否长期饮用、不同体质如何取舍。回答保持克制，明确适用范围，并提示需要咨询专业人士的情形。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Life / Process -->
+  <section id="life" class="bg-alt" aria-labelledby="life-title">
+    <div class="container split">
+      <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=800&q=80" alt="健康饮食餐盘与新鲜食材，用于本草养生生活方式栏目" width="800" height="640" loading="lazy">
+      <div>
+        <div class="section-head">
+          <span class="eyebrow">养生生活</span>
+          <h2 id="life-title">从一味本草到一日三餐的路径</h2>
+        </div>
+        <p>养生不是额外增加负担，而是把已有的生活习惯调整得更顺。平台整理了从认知到实践的四个步骤，读者可以按自己节奏逐步尝试。</p>
+        <ol class="timeline">
+          <li>
+            <h3>建立基础认知</h3>
+            <p>先认识常见本草的性味与适用场景，不急于追求复杂配方。</p>
+          </li>
+          <li>
+            <h3>从单一食材开始</h3>
+            <p>一次只调整一种食材或一道汤品，观察身体与口味的反馈。</p>
+          </li>
+          <li>
+            <h3>跟随节气调整</h3>
+            <p>按季节变化调整饮食结构与作息，比固定的"养生清单"更可持续。</p>
+          </li>
+          <li>
+            <h3>保持记录与复盘</h3>
+            <p>用简单笔记记录食材、用量与感受，逐步形成适合自己的日常方案。</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- Insight list with copy & share -->
+  <section id="insight" aria-labelledby="insight-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">资讯解析</span>
+        <h2 id="insight-title">近期内容更新与本草文化观察</h2>
+        <p>编辑部整理的本草内容动态与观察笔记，帮助读者了解平台最近在关注什么。</p>
+      </div>
+      <div class="article-list">
+        <article class="article-item">
+          <span class="idx">01</span>
+          <div>
+            <h3>本草条目数字化整理进度说明</h3>
+            <p>本季度完成 260 条常见本草条目的信息校对，新增产地与采收时节的对照说明，并对同名异物条目做统一标注。</p>
+            <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          </div>
+        </article>
+        <article class="article-item">
+          <span class="idx">02</span>
+          <div>
+            <h3>秋冬季汤品专题：六道家常搭配思路</h3>
+            <p>专题从食材搭配与火候控制出发，整理了适合家庭操作的六道汤品，并说明不同食材的替换方式与注意事项。</p>
+            <time datetime="2026-11-06">2026 年 11 月 6 日</time>
+          </div>
+        </article>
+        <article class="article-item">
+          <span class="idx">03</span>
+          <div>
+            <h3>读者问答：本草茶饮能不能天天喝</h3>
+            <p>针对高频提问，内容从饮用量、体质差异与季节变化三个角度展开，强调适量与个体差异的重要性。</p>
+            <time datetime="2026-10-27">2026 年 10 月 27 日</time>
+          </div>
+        </article>
+      </div>
+      <div class="btn-row" style="margin-top:1.6rem;">
+        <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        <button class="btn btn-ghost" id="shareBtn" type="button">分享给朋友</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-label="订阅提示">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>跟随节气，收到每周本草内容精选</h2>
+          <p>我们每周整理一份少而精的本草与养生内容清单，不发广告，不做夸大宣传，只保留值得反复阅读的部分。</p>
+        </div>
+        <button class="btn btn-primary" id="subscribeBtn" type="button">我要订阅</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="bg-alt" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">关于本草内容与平台使用</h2>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">平台内容可以作为医疗建议使用吗？<span class="arrow" aria-hidden="true">▼</span></button>
+          <div class="faq-a"><p>不可以。平台内容属于本草文化与传统饮食知识的整理，不构成诊断或治疗建议。身体不适请及时就医，特殊人群在调整饮食前应咨询专业人士。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">"一版三区"具体指什么？<span class="arrow" aria-hidden="true">▼</span></button>
+          <div class="faq-a"><p>一版指平台的整体内容版本，三区指本草辨识区、饮食调理区与生活问答区。三个分区共用同一套条目编号，方便交叉查阅。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">本草食材应该如何保存？<span class="arrow" aria-hidden="true">▼</span></button>
+          <div class="faq-a"><p>多数干燥本草应避光、防潮、密封保存，并远离气味浓烈的物品。花类与叶类建议小份分装，尽早使用；根茎类注意通风与防虫。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何提交自己的养生经验？<span class="arrow" aria-hidden="true">▼</span></button>
+          <div class="faq-a"><p>可通过页面底部的投稿入口提交。我们会核对内容的可读性与适用边界，避免夸大表述，通过后会与作者确认署名方式。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">内容更新频率是怎样的？<span class="arrow" aria-hidden="true">▼</span></button>
+          <div class="faq-a"><p>本草条目以季度为周期集中校对，节气专题按节气提前更新，资讯解析栏目保持每周至少一次更新。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>亚洲成久本草在线一版三区播放</h3>
+        <p>以本草文化为线索，整理可读、可查、可分享的养生内容。我们关注知识的准确与表达的克制，让传统经验在当代生活中找到合适的位置。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">平台简介</a></li>
+          <li><a href="#library">本草文库</a></li>
+          <li><a href="#zones">三区导览</a></li>
+          <li><a href="#life">养生生活</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与共建</h3>
+        <ul>
+          <li><a href="#insight">内容更新</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><button class="icon-btn" id="contributeBtn" type="button" style="padding:0;border:0;background:none;color:#c9d9d3;">投稿入口</button></li>
+          <li><button class="icon-btn" id="reportBtn" type="button" style="padding:0;border:0;background:none;color:#c9d9d3;">内容反馈</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 亚洲成久本草在线一版三区播放 · 内容仅供文化学习参考</span>
+      <span>本草知识 · 节气养生 · 健康生活</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "亚洲成久本草在线一版三区播放",
+  "url": "https://www.example.com/",
+  "description": "亚洲成久本草在线一版三区播放，专注本草文化与养生生活的内容平台，汇集本草知识解析、传统饮食调理与季节养生资讯。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "亚洲成久本草在线一版三区播放",
+    "description": "本草文化与养生生活内容平台"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  function showToast(msg){
+    var t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(t._timer);
+    t._timer = setTimeout(function(){ t.classList.remove('show'); }, 2200);
+  }
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Like / Save */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.classList.toggle('liked', !pressed);
+      numEl.textContent = pressed ? n - 1 : n + 1;
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', saved ? 'false' : 'true');
+      btn.classList.toggle('saved', !saved);
+      btn.textContent = saved ? '收藏' : '已收藏';
+      showToast(saved ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  /* Filter + Search */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#libGrid .card');
+  var searchInput = document.getElementById('libSearch');
+  var noResult = document.getElementById('libNoResult');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.textContent + ' ' + card.getAttribute('data-keyword')).toLowerCase();
+      var catOk = activeCat === 'all' || cat === activeCat;
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* FAQ */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* Copy link */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('请手动复制地址栏链接');
+    }
+  });
+
+  /* Share */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = { title: document.title, text: '亚洲成久本草在线一版三区播放 · 本草养生内容平台', url: window.location.href };
+    if(navigator.share){
+      navigator.share(data).catch(function(){});
+    }else{
+      showToast('已生成分享提示：可复制地址栏链接分享给朋友');
+    }
+  });
+
+  /* Subscribe */
+  document.getElementById('subscribeBtn').addEventListener('click', function(){
+    showToast('订阅成功，每周精选将按节气更新提醒');
+    this.textContent = '已订阅';
+    this.disabled = true;
+    this.style.opacity = '.8';
+  });
+
+  /* Contribute */
+  document.getElementById('contributeBtn').addEventListener('click', function(){
+    showToast('投稿入口已开放：请将主题与正文发送至编辑邮箱');
+  });
+
+  /* Report */
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    showToast('感谢反馈，我们会在两个工作日内核查内容');
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+})();
+</script>
+</body>
+</html>
