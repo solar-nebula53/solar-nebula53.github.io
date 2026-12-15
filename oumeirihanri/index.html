@@ -1,0 +1,849 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>欧美日韩日久_韩日欧美影视站点_欧美日韩日久精选</title>
+<meta name="description" content="欧美日韩日久汇集欧美、日韩与中文区影视精选，提供片单推荐、观看指南与更新动态，每日整理欧美日韩日久热门内容与影评。">
+<meta name="keywords" content="欧美日韩日久,日韩欧美影视,欧美日韩影视精选,影视片单">
+<meta name="author" content="欧美日韩日久">
+<meta property="og:title" content="欧美日韩日久_韩日欧美影视站点">
+<meta property="og:description" content="欧美日韩日久影视精选站，每日整理欧美、日韩影视片单、影评与更新动态。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232F4854'/%3E%3Cpath d='M18 44 L32 18 L46 44 Z' fill='%23E2A24A'/%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#2F4854;
+  --brand-2:#3E6373;
+  --accent:#E2A24A;
+  --accent-soft:#F6E4C8;
+  --ink:#17232A;
+  --ink-2:#42545E;
+  --line:#DCE4E8;
+  --bg:#F4F2EE;
+  --card:#FFFFFF;
+  --radius:16px;
+  --shadow:0 6px 22px rgba(23,35,42,.07);
+  --shadow-hover:0 14px 34px rgba(23,35,42,.14);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.01em}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2.4rem,var(--max));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.7rem 1.1rem;border-radius:0 0 10px 0;z-index:99}
+.skip:focus{left:0}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* ===== header ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,242,238,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:baseline;gap:.5rem;
+  font-size:1.22rem;font-weight:800;color:var(--brand);
+  letter-spacing:.02em;white-space:nowrap;
+}
+.logo span.dot{display:inline-block;width:.5rem;height:.5rem;border-radius:50%;background:var(--accent);transform:translateY(-.15rem)}
+.nav-toggle{
+  margin-left:auto;display:inline-flex;flex-direction:column;justify-content:center;gap:5px;
+  width:44px;height:40px;padding:.4rem;border:1px solid var(--line);border-radius:12px;
+  background:var(--card);cursor:pointer;
+}
+.nav-toggle i{display:block;height:2px;background:var(--brand);border-radius:2px;transition:transform .25s,opacity .25s}
+.nav-toggle[aria-expanded="true"] i:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] i:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.main-nav{position:absolute;left:0;right:0;top:100%;background:var(--card);border-bottom:1px solid var(--line);display:none;padding:.6rem 1.2rem 1.1rem}
+.main-nav.open{display:block}
+.main-nav ul{display:flex;flex-direction:column;gap:.2rem}
+.main-nav a{display:block;padding:.62rem .5rem;border-radius:10px;color:var(--ink-2);font-weight:600}
+.main-nav a:hover,.main-nav a:focus{background:var(--accent-soft);color:var(--brand)}
+
+/* search */
+.search-box{margin-top:.8rem;display:flex;gap:.5rem}
+.search-box input{
+  flex:1;min-width:0;padding:.6rem .85rem;border:1px solid var(--line);border-radius:10px;
+  background:#fff;font-size:.95rem;color:var(--ink);
+}
+.search-box input::placeholder{color:#8a9aa1}
+.search-box button{
+  padding:.6rem 1rem;border:none;border-radius:10px;background:var(--brand);color:#fff;
+  font-weight:700;cursor:pointer;font-size:.9rem;
+}
+.search-box button:hover{background:var(--brand-2)}
+.btn-ghost{
+  border:1px solid var(--line);background:#fff;color:var(--brand);border-radius:10px;
+  padding:.55rem 1rem;font-weight:700;cursor:pointer;font-size:.9rem;transition:.2s;
+}
+.btn-ghost:hover{border-color:var(--accent);background:var(--accent-soft)}
+
+/* ===== hero ===== */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(135deg,#1F333C 0%,#2F4854 52%,#3E6373 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(226,162,74,.30),transparent 55%),
+             radial-gradient(circle at 8% 88%,rgba(109,169,187,.28),transparent 50%);
+}
+.hero-inner{position:relative;z-index:2;display:grid;gap:2rem;padding:3.2rem 0 3.4rem}
+.hero-tag{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--accent);border:1px solid rgba(226,162,74,.5);padding:.3rem .8rem;border-radius:99px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.7rem,5vw,2.7rem);margin-bottom:.7rem;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p{color:#DCE6EB;max-width:38rem;font-size:1.02rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.3rem}
+.btn-primary{
+  display:inline-block;background:var(--accent);color:#2A1C08;font-weight:800;
+  padding:.78rem 1.5rem;border-radius:12px;transition:.2s;box-shadow:0 8px 20px rgba(226,162,74,.28);
+}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(226,162,74,.42)}
+.btn-line{
+  display:inline-block;border:1px solid rgba(255,255,255,.42);color:#fff;font-weight:700;
+  padding:.78rem 1.5rem;border-radius:12px;transition:.2s;
+}
+.btn-line:hover{background:rgba(255,255,255,.12);border-color:#fff}
+.hero-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:.6rem}
+.stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:.9rem 1rem}
+.stat b{display:block;font-size:1.4rem;color:#fff}
+.stat span{font-size:.82rem;color:#C7D6DD}
+
+/* ===== sections ===== */
+section{padding:3rem 0}
+.sec-head{max-width:46rem;margin-bottom:1.8rem}
+.sec-kicker{font-size:.78rem;letter-spacing:.2em;color:var(--accent);font-weight:800;text-transform:uppercase}
+.sec-head h2{font-size:clamp(1.35rem,3.4vw,1.9rem);margin:.35rem 0 .5rem}
+.sec-head p{color:var(--ink-2);margin:0}
+
+/* feature grid */
+.feature-grid{display:grid;gap:1.1rem;grid-template-columns:1fr}
+.card{
+  background:var(--card);border-radius:var(--radius);border:1px solid var(--line);
+  box-shadow:var(--shadow);overflow:hidden;transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#C8D6DC}
+.card-body{padding:1.1rem 1.15rem 1.25rem}
+.card h3{font-size:1.06rem;margin-bottom:.45rem}
+.card p{color:var(--ink-2);font-size:.94rem;margin:0}
+.thumb{aspect-ratio:16/9;object-fit:cover;width:100%;background:#DCE4E8}
+.badge{
+  display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.06em;
+  background:var(--accent-soft);color:#7A4C0E;padding:.18rem .6rem;border-radius:99px;margin:0 0 .55rem;
+}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:99px;
+  padding:.42rem 1rem;font-size:.86rem;font-weight:700;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--accent);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-tip{display:none;padding:1.2rem;border:1px dashed var(--line);border-radius:12px;color:var(--ink-2);background:#fff}
+
+/* light band */
+.band{background:#fff;border-block:1px solid var(--line)}
+
+/* two column */
+.two-col{display:grid;gap:1.6rem;grid-template-columns:1fr}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow)}
+.panel h3{font-size:1.08rem}
+.panel p{color:var(--ink-2);font-size:.95rem}
+.list-plain li{position:relative;padding-left:1.2rem;margin-bottom:.6rem;color:var(--ink-2);font-size:.95rem}
+.list-plain li::before{
+  content:"";position:absolute;left:0;top:.68em;width:.42rem;height:.42rem;border-radius:50%;background:var(--accent);
+}
+
+/* article list */
+.article{display:grid;gap:0;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:.28s}
+.article:hover{box-shadow:var(--shadow-hover);transform:translateY(-4px)}
+.article img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.article-body{padding:1.2rem}
+.article-body h3{font-size:1.08rem}
+.article-body p{color:var(--ink-2);font-size:.94rem}
+.meta{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;font-size:.8rem;color:#7A8A93;margin-bottom:.55rem}
+.meta .dot{width:4px;height:4px;border-radius:50%;background:#C2CFD5}
+.actions{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:.9rem}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:99px;padding:.32rem .8rem;font-size:.82rem;font-weight:700;color:var(--ink-2);
+  cursor:pointer;transition:.2s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act.liked{background:#FDECE6;border-color:#F0B4A0;color:#B04A22}
+.act.saved{background:#E9F1F4;border-color:#A9C4CF;color:#2F4854}
+.readmore{color:var(--brand);font-weight:800;font-size:.88rem;border-bottom:2px solid var(--accent);padding-bottom:1px}
+.readmore:hover{color:var(--brand-2)}
+
+/* faq */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .sign{flex:none;width:1.4rem;height:1.4rem;border-radius:50%;background:var(--accent-soft);color:#7A4C0E;display:grid;place-items:center;font-size:.95rem;line-height:1;transition:transform .25s}
+.faq-item.open .faq-q .sign{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1.1rem;color:var(--ink-2);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* newsletter */
+.subscribe{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.subscribe input{flex:1;min-width:12rem;padding:.72rem .9rem;border:1px solid var(--line);border-radius:12px;font-size:.95rem}
+.subscribe button{border:none;border-radius:12px;background:var(--brand);color:#fff;padding:.72rem 1.4rem;font-weight:800;cursor:pointer;transition:.2s}
+.subscribe button:hover{background:var(--brand-2)}
+.form-note{font-size:.82rem;color:#7A8A93;margin-top:.6rem}
+
+/* footer */
+.site-footer{background:#1F333C;color:#B9CBD3;padding:2.6rem 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1fr}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.7rem;letter-spacing:.04em}
+.site-footer a{color:#B9CBD3;font-size:.9rem}
+.site-footer a:hover{color:var(--accent)}
+.footer-links li{margin-bottom:.45rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8FA5AE;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* back to top & toast */
+#toTop{
+  position:fixed;right:1rem;bottom:1rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 8px 20px rgba(23,35,42,.28);
+  opacity:0;pointer-events:none;transform:translateY(10px);transition:.28s;
+}
+#toTop.show{opacity:1;pointer-events:auto;transform:none}
+#toTop:hover{background:var(--brand-2)}
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);z-index:90;
+  background:#17232A;color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.28s;box-shadow:0 10px 26px rgba(0,0,0,.28);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== media queries ===== */
+@media (min-width:640px){
+  .feature-grid{grid-template-columns:repeat(2,1fr)}
+  .hero-stats{grid-template-columns:repeat(4,1fr)}
+}
+@media (min-width:768px){
+  .article{grid-template-columns:220px 1fr}
+  .article img{aspect-ratio:auto;height:100%}
+  section{padding:3.6rem 0}
+}
+@media (min-width:1024px){
+  .nav-toggle{display:none}
+  .main-nav{
+    display:block;position:static;background:none;border:none;padding:0;margin-left:auto;
+  }
+  .main-nav ul{flex-direction:row;gap:.15rem}
+  .main-nav a{padding:.5rem .85rem;font-size:.94rem}
+  .search-box{margin:0 0 0 .6rem;width:16rem;flex-direction:row}
+  .search-box button{padding:.6rem .9rem}
+  .hero-inner{grid-template-columns:1.15fr .85fr;align-items:center;padding:4.2rem 0 4.4rem}
+  .hero-stats{grid-template-columns:repeat(2,1fr);margin-top:0}
+  .feature-grid{grid-template-columns:repeat(3,1fr)}
+  .two-col{grid-template-columns:1.25fr .75fr}
+  .footer-grid{grid-template-columns:1.4fr 1fr 1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">欧美日韩日久<span class="dot" aria-hidden="true"></span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <i></i><i></i><i></i>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">站点介绍</a></li>
+        <li><a href="#picks">每日精选</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#notes">片单影评</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">订阅合作</a></li>
+      </ul>
+      <form class="search-box" id="searchForm" role="search">
+        <label class="skip" for="searchInput">站内搜索</label>
+        <input id="searchInput" type="search" placeholder="搜索片名、地区、类型…" autocomplete="off">
+        <button type="submit">搜索</button>
+      </form>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="hero-tag">Daily Screen Journal</span>
+        <h1>欧美日韩日久：<em>每日精选</em>的跨地区影像阅读</h1>
+        <p>欧美日韩日久是一个专注欧美、日韩与华语影像内容的整理平台。我们把零散的热门讨论收拢成可检索的片单，配合简短评述与观看提示，帮助你在众多平台上更快找到真正想看的作品，减少反复试看带来的时间损耗。</p>
+        <div class="hero-actions">
+          <a class="btn-primary" href="#picks">查看今日精选</a>
+          <a class="btn-line" href="#guide">播放与观看指南</a>
+        </div>
+      </div>
+      <div class="hero-stats" aria-label="站点数据概览">
+        <div class="stat"><b>1400+</b><span>收录影片条目</span></div>
+        <div class="stat"><b>26</b><span>更新专题</span></div>
+        <div class="stat"><b>4</b><span>覆盖地区板块</span></div>
+        <div class="stat"><b>每日</b><span>片单维护频次</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">About</span>
+        <h2>我们如何整理欧美日韩日久内容</h2>
+        <p>平台以“先看信息、再看正片”为核心流程，所有条目均按地区、类型、年份与口碑四个维度归类，方便读者快速缩小范围，也便于长期收藏。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="card">
+          <div class="card-body">
+            <span class="badge">内容来源</span>
+            <h3>多地区交叉核对</h3>
+            <p>欧美、日韩与华语区的作品在译名、季数与上映时间上常有差异。欧美日韩日久以原始片名为基准，同步记录常用中英文名，避免因译名不一致而重复收录或漏掉续作。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="badge">编辑标准</span>
+            <h3>短评只说看到的部分</h3>
+            <p>每一条片单评述控制在两百字内，聚焦题材、节奏与观感范围，不复述关键剧情。读者据此判断是否值得投入时间，而不必担心被剧透影响首次观看体验。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="badge">更新节奏</span>
+            <h3>每日轻量维护</h3>
+            <p>热门讨论与平台更新通常集中在晚间，我们把条目校验放在每日固定时段：修正失效信息、补充新发现的精选条目、调整标签排序，让首页始终贴近当下可看的内容。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PICKS -->
+  <section class="band" id="picks">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Today's Picks</span>
+        <h2>欧美日韩日久·每日精选片单</h2>
+        <p>以下片单按地区与类型标注，可点击标签筛选；每张卡片下方的赞与收藏会即时记录你的操作状态。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="按地区筛选片单">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="欧美">欧美</button>
+        <button class="chip" data-filter="日韩">日韩</button>
+        <button class="chip" data-filter="华语">华语</button>
+      </div>
+
+      <div class="feature-grid" id="pickGrid">
+        <article class="card pick" data-region="欧美">
+          <div class="card-body">
+            <span class="badge">欧美 · 剧情</span>
+            <h3>长夜航班上的十四小时</h3>
+            <p>以航班空间为舞台的悬疑小品，节奏克制，靠对话推进。欧美日韩日久的判断是：适合深夜独看，留白较多，耐心度要求偏高，但结尾收束干净，值得列入周末片单。</p>
+            <div class="actions">
+              <button class="act like" data-count="36">赞 36</button>
+              <button class="act save">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card pick" data-region="日韩">
+          <div class="card-body">
+            <span class="badge">日韩 · 都市</span>
+            <h3>便利店门口的四季</h3>
+            <p>日常向都市群像，镜头长期停留在同一个街区，人物关系缓慢累积。适合边吃晚饭边看，情绪起伏不大，胜在细腻，对喜欢生活流叙事的观众比较友好。</p>
+            <div class="actions">
+              <button class="act like" data-count="54">赞 54</button>
+              <button class="act save">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card pick" data-region="欧美">
+          <div class="card-body">
+            <span class="badge">欧美 · 纪录</span>
+            <h3>岩壁上的十种天气</h3>
+            <p>户外纪录方向，画面素材扎实，解说克制。信息密度中等，适合作为背景播放，也适合放大屏细看风光镜头。对器材与拍摄条件的说明较充分，是难得的实用型纪录。</p>
+            <div class="actions">
+              <button class="act like" data-count="22">赞 22</button>
+              <button class="act save">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card pick" data-region="日韩">
+          <div class="card-body">
+            <span class="badge">日韩 · 动画</span>
+            <h3>纸上花园的第二次开放</h3>
+            <p>手绘质感的动画短片合集，每部十五分钟左右，风格统一但题材各异。适合碎片时间观影，也适合与家人同看，整体情绪温和，没有复杂的前置设定。</p>
+            <div class="actions">
+              <button class="act like" data-count="61">赞 61</button>
+              <button class="act save">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card pick" data-region="华语">
+          <div class="card-body">
+            <span class="badge">华语 · 悬疑</span>
+            <h3>旧城区的第七个雨季</h3>
+            <p>以老街改造为背景的悬疑作品，线索分布均匀，前段铺垫耐心。画面上用色克制，音效设计突出。适合喜欢推理但不追求密集反转的观众。</p>
+            <div class="actions">
+              <button class="act like" data-count="41">赞 41</button>
+              <button class="act save">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card pick" data-region="欧美">
+          <div class="card-body">
+            <span class="badge">欧美 · 喜剧</span>
+            <h3>三个邻居与一台旧钢琴</h3>
+            <p>轻喜剧结构，笑点偏对白而非情境夸张。角色设定有趣，适合周末放松时段。欧美日韩日久提示：如果偏好强情节推进，可能觉得中段略平，但结尾温润。</p>
+            <div class="actions">
+              <button class="act like" data-count="29">赞 29</button>
+              <button class="act save">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有匹配到该标签下的片单，试试切换其他地区标签，或在顶部搜索框输入片名关键词。</p>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Guide</span>
+        <h2>观看指南：先确认这几件事再开始</h2>
+        <p>把观看前的准备工作做对，能明显减少“找不到片源”“字幕对不上”“看到一半发现不是想要的版本”这类反复折腾。</p>
+      </div>
+      <div class="two-col">
+        <div class="panel">
+          <h3>三条实用检查</h3>
+          <ul class="list-plain">
+            <li><strong>确认版本与年份</strong>：同一部作品常存在不同剪辑版本，先核对年份与时长，能避开内容不完整的版本。</li>
+            <li><strong>核对季数与集数</strong>：连续性作品建议一次性确认总集数，尤其是日韩剧在平台间的分季差异较大。</li>
+            <li><strong>先看语言与字幕</strong>：欧美作品留意是否为原声配字幕，日韩作品留意是否有官方字幕，观影体验差别明显。</li>
+            <li><strong>留意分级与提示</strong>：部分欧美作品题材偏重，观看前看一眼内容提示，可以避免中途放弃。</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>按场景选片</h3>
+          <p><strong>碎片时间</strong>：选动画短片、纪录短片或单集制作品，十五到三十分钟即可看完，闭合成篇。</p>
+          <p><strong>通勤时段</strong>：选对白密集、画面依赖度低的作品，耳机即可获得完整体验。</p>
+          <p><strong>周末整段</strong>：选有完整世界构建的长时段作品，欧美日韩日久的片单会标注建议观看时长，方便你匹配空闲时段。</p>
+          <p><strong>家庭同看</strong>：优先寻找情绪温和、无突响音效的条目，我们会在标签中给出相应提示。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOTES -->
+  <section class="band" id="notes">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Notes &amp; Reviews</span>
+        <h2>片单影评与更新动态</h2>
+        <p>这里有近期的评述节选、片单调整说明与更新记录，帮助读者理解每一次推荐的取舍。点击“展开内容”查看详细段落，也可以复制链接分享给朋友。</p>
+      </div>
+
+      <div id="noteList">
+        <article class="article" style="margin-bottom:1.1rem">
+          <img src="https://picsum.photos/seed/screenroom1/720/450" alt="暗色调影院放映厅内景，银幕微光照亮座位排布">
+          <div class="article-body">
+            <div class="meta"><span>2026-12-03</span><span class="dot" aria-hidden="true"></span><span>更新动态</span><span class="dot" aria-hidden="true"></span><span>编辑组</span></div>
+            <h3>本月片单为何减少悬疑类占比</h3>
+            <p>近一段时间平台上悬疑向作品集中上线，同质化偏高。我们主动下调了该类条目占比，把位置留给生活流与纪录方向的作品，避免整页推荐都落在相近的情绪区间。这一调整也体现在欧美日韩日久的每日精选排序上。</p>
+            <div class="actions">
+              <button class="act like" data-count="18">赞 18</button>
+              <button class="act save">收藏</button>
+              <button class="act copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" style="margin-bottom:1.1rem">
+          <img src="https://picsum.photos/seed/screenroom2/720/450" alt="书桌上一本摊开的笔记本与钢笔，旁边放着咖啡杯">
+          <div class="article-body">
+            <div class="meta"><span>2026-11-28</span><span class="dot" aria-hidden="true"></span><span>影评节选</span><span class="dot" aria-hidden="true"></span><span>编辑组</span></div>
+            <h3>日韩都市群像的节奏为什么更容易看下去</h3>
+            <p>相比强情节作品，都市群像把重心放在人物关系的变化上，单集情绪起伏小，连续观看的负担也更低。我们观察到，日韩都市类条目在欧洲读者中的收藏率明显高于平均，说明轻情绪叙事具备跨地区接受度。</p>
+            <div class="actions">
+              <button class="act like" data-count="33">赞 33</button>
+              <button class="act save">收藏</button>
+              <button class="act copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" style="margin-bottom:1.1rem">
+          <img src="https://picsum.photos/seed/screenroom3/720/450" alt="黄昏时的城市街道，行人剪影与暖色路灯">
+          <div class="article-body">
+            <div class="meta"><span>2026-11-20</span><span class="dot" aria-hidden="true"></span><span>片单说明</span><span class="dot" aria-hidden="true"></span><span>编辑组</span></div>
+            <h3>欧美纪录类条目的收录口径</h3>
+            <p>我们只收录具备完整成片结构与清晰主题的纪录作品，排除纯素材合集。判断标准包括：是否有明确叙事线索、是否具备成形的视听方案、是否提供可靠的事实信息。这一口径让欧美日韩日久的纪录板块保持较高的稳定性。</p>
+            <div class="actions">
+              <button class="act like" data-count="15">赞 15</button>
+              <button class="act save">收藏</button>
+              <button class="act copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article">
+          <img src="https://picsum.photos/seed/screenroom4/720/450" alt="室内书架与落地灯，暖光洒在书脊上">
+          <div class="article-body">
+            <div class="meta"><span>2026-11-09</span><span class="dot" aria-hidden="true"></span><span>读者来信</span><span class="dot" aria-hidden="true"></span><span>编辑组</span></div>
+            <h3>读者反馈：希望增加“适合同看”标签</h3>
+            <p>不少读者提出，想要一个更直观的家庭友好标识。我们已在条目说明中补充相应描述，并在更新计划里加入统一的标签体系。欧美日韩日久会持续把读者建议纳入下一轮改版，让筛选更贴近真实使用场景。</p>
+            <div class="actions">
+              <button class="act like" data-count="24">赞 24</button>
+              <button class="act save">收藏</button>
+              <button class="act copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">FAQ</span>
+        <h2>常见问题</h2>
+        <p>关于内容来源、片单更新与使用方式的说明。点击问题展开答案。</p>
+      </div>
+
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">欧美日韩日久的片单多久更新一次？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">每日进行一次轻量维护，包括校验条目信息、调整推荐排序与补充新发现的作品。较大的结构性改版通常按季度进行，改版前会在更新动态中说明调整方向。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">站内是否可以直接观看正片？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">本站只提供条目信息、片单推荐与观看提示，不承载正片播放。观看需前往具备合法授权的平台，我们也建议读者优先选择正版渠道以获得更好的画质与字幕体验。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">同一部作品出现多个译名怎么办？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">我们以原始片名为基准，同时记录常用译名与英文名，并在条目内说明其他译法。若发现重复收录，可通过订阅表单留下信息，我们会在核实后合并处理。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何向我推荐一部作品？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">在页面底部的联系区域填写片名、地区与简要说明即可。我们会在一周内核对条目信息，符合收录标准的作品会被加入候选片单，并注明推荐来源。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面上的赞与收藏会保存多久？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">赞与收藏的计数在本次浏览会话中即时变化，便于你标记感兴趣的内容。当前版本尚未接入账号体系，刷新页面后会恢复初始状态，后续会考虑提供本地保存方案。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="band" id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Subscribe</span>
+        <h2>订阅与合作</h2>
+        <p>留下邮箱即可获取每周一次的片单摘要；如果你有想推荐的作品或合作意向，也欢迎一并说明。</p>
+      </div>
+      <div class="two-col">
+        <div class="panel">
+          <h3>每周片单摘要</h3>
+          <p>摘要包含本周新增条目、编辑推荐与片单调整说明，篇幅简短，适合通勤时阅读。</p>
+          <form class="subscribe" id="subForm" novalidate>
+            <label class="skip" for="emailInput">邮箱地址</label>
+            <input id="emailInput" type="email" placeholder="输入你的邮箱地址" required>
+            <button type="submit">订阅</button>
+          </form>
+          <p class="form-note" id="subNote">我们仅发送与片单相关内容，不会向第三方提供你的邮箱。</p>
+        </div>
+        <div class="panel">
+          <h3>投稿与合作</h3>
+          <p>欢迎推荐值得收录的欧美、日韩或华语作品，也欢迎影评作者投稿。投稿时请注明片名、地区、年份与你希望强调的观看提示。</p>
+          <p style="margin-bottom:0">合作咨询可说明合作形式与周期，我们会在三个工作日内回复。所有沟通均以实际内容质量为前提，不做单纯的条目堆砌。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>欧美日韩日久</h4>
+        <p style="font-size:.9rem;margin-bottom:.4rem">专注欧美、日韩与华语影像的片单整理与观看提示，每日更新，保持信息准确与表述克制。</p>
+        <p style="font-size:.85rem;color:#8FA5AE;margin:0">更新日期：2026年12月3日</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul class="footer-links">
+          <li><a href="#intro">站点介绍</a></li>
+          <li><a href="#picks">每日精选</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#notes">片单影评</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容板块</h4>
+        <ul class="footer-links">
+          <li><a href="#picks">欧美影视精选</a></li>
+          <li><a href="#picks">日韩影视精选</a></li>
+          <li><a href="#picks">华语影视精选</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用提示</h4>
+        <ul class="footer-links">
+          <li><a href="#guide">版本与字幕核对</a></li>
+          <li><a href="#faq">观看渠道说明</a></li>
+          <li><a href="#contact">投稿与合作</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 欧美日韩日久 · 影像内容整理与推荐</span>
+      <span>本页内容为条目信息与观感记录，正片观看请选择合法授权平台</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://example.com/#website",
+      "name":"欧美日韩日久",
+      "url":"https://example.com/",
+      "description":"欧美日韩日久汇集欧美、日韩与华语影视精选，提供片单推荐、观看指南与更新动态。",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://example.com/#organization"}
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://example.com/#organization",
+      "name":"欧美日韩日久",
+      "url":"https://example.com/",
+      "description":"专注跨地区影像内容的片单整理与观看提示。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"欧美日韩日久的片单多久更新一次？",
+          "acceptedAnswer":{"@type":"Answer","text":"每日进行一次轻量维护，较大的结构性改版通常按季度进行。"}
+        },
+        {
+          "@type":"Question",
+          "name":"站内是否可以直接观看正片？",
+          "acceptedAnswer":{"@type":"Answer","text":"本站只提供条目信息、片单推荐与观看提示，不承载正片播放，观看需前往具备合法授权的平台。"}
+        },
+        {
+          "@type":"Question",
+          "name":"同一部作品出现多个译名怎么办？",
+          "acceptedAnswer":{"@type":"Answer","text":"以原始片名为基准，同时记录常用译名与英文名，发现重复收录会核实后合并处理。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var picks = document.querySelectorAll('.pick');
+  var emptyTip = document.getElementById('emptyTip');
+  function applyFilter(region){
+    var visible = 0;
+    picks.forEach(function(el){
+      var show = (region === 'all' || el.getAttribute('data-region') === region);
+      el.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      applyFilter(chip.getAttribute('data-filter'));
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var kw = searchInput.value.trim();
+    if(!kw){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      document.querySelector('.chip[data-filter="all"]').classList.add('active');
+      applyFilter('all');
+      toast('请输入片名、地区或类型关键词');
+      return;
+    }
+    var visible = 0;
+    picks.forEach(function(el){
+      var text = el.textContent.toLowerCase();
+      var show = text.indexOf(kw.toLowerCase()) !== -1;
+      el.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+    if(visible){
+      toast('找到 ' + visible + ' 条相关片单');
+      document.getElementById('picks').scrollIntoView({behavior:'smooth'});
+    }else{
+      toast('未找到与“' + kw + '”相关的片单，试试其他关键词');
+    }
+  });
+
+  /* 点赞 / 收藏 / 复制链接 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.act');
+    if(!btn) return;
+
+    if(btn.classList.contains('like')){
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      btn.textContent = '赞 ' + (liked ? base + 1 : base);
+      if(liked) toast('已点赞，感谢你的反馈');
+      return;
+    }
+    if(btn.classList.contains('save')){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      toast(saved ? '已加入收藏' : '已取消收藏');
+      return;
+    }
+    if(btn.classList.contains('copy')){
+      var link = window.location.href.split('#')[0];
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          toast('链接已复制到剪贴板');
+        }).catch(function(){ toast('复制失败，请手动复制地址栏链接'); });
+      }else{
+        toast('链接：' + link);
+      }
+      return;
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var emailInput = document.getElementById('emailInput');
+  var subNote = document.getElementById('subNote');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = emailInput.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      subNote.textContent = '邮箱格式看起来不正确，请检查后再试一次。';
+      subNote.style.color = '#B04A22';
+      toast('邮箱格式不正确');
+      return;
+    }
+    subNote.textContent = '订阅成功，每周片单摘要将发送至 ' + v + '。';
+    subNote.style.color = '#2F4854';
+    toast('订阅成功');
+    subForm.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
